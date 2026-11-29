@@ -6,8 +6,8 @@
     <title>Aldergrove</title>
     <meta name="description" content="Aldergrove is an AI that runs on your Mac. It takes care of the small jobs in your day, answers with its sources and checks its own work, even offline." />
     <link rel="icon" type="image/svg+xml" href="./mark.svg" />
-    <script type="module" crossorigin src="./assets/main-DRhw3cWs.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/main--7t1O3Tt.css">
+    <script type="module" crossorigin src="./assets/main-CxTzcJu0.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/main-CVg2VKxy.css">
   </head>
   <body>
     <header class="nav" id="top">
@@ -46,24 +46,41 @@
 
         <!-- The app, drawn in code -->
         <div class="wrap">
-          <figure class="appwin reveal" aria-label="The Aldergrove app's new-chat screen">
-            <div class="appwin-stage">
-              <div class="aw">
-                <div class="aw-bar">
-                  <span class="aw-dots" aria-hidden="true"><i></i><i></i><i></i></span>
-                  <span class="aw-icon" aria-hidden="true"><svg viewBox="0 0 20 20"><rect x="3" y="4" width="14" height="12" rx="2.5"/><path d="M8 4v12"/></svg></span>
-                  <span class="aw-icon" aria-hidden="true"><svg viewBox="0 0 20 20"><path d="M10 4.5v11M4.5 10h11"/></svg></span>
-                  <span class="aw-modes" aria-hidden="true">
-                    <span class="aw-mode on"><svg viewBox="0 0 20 20"><path d="M4.5 5h11v8h-7l-4 3z"/></svg>Chat</span>
-                    <span class="aw-mode"><svg viewBox="0 0 20 20"><path d="M7.5 6 3.5 10l4 4M12.5 6l4 4-4 4"/></svg>Code</span>
-                  </span>
-                  <span class="aw-title"><span class="mark aw-title-mark" data-mark></span>Aldergrove</span>
-                </div>
-                <div class="aw-body">
+          <figure class="appwin reveal" aria-label="The Aldergrove app: chats and a calendar on the left, the day line in the middle, the Inspector on the right">
+            <div class="appwin-stage" data-w="1280">
+              <div class="aw aw2">
+                <aside class="aws" aria-hidden="true">
+                  <div class="aws-top">
+                    <span class="aw-dots"><i></i><i></i><i></i></span>
+                    <span class="aw-icon"><svg viewBox="0 0 20 20"><rect x="3" y="4" width="14" height="12" rx="2.5"/><path d="M8 4v12"/></svg></span>
+                    <span class="aw-modes">
+                      <span class="aw-mode on"><svg viewBox="0 0 20 20"><path d="M4.5 5h11v8h-7l-4 3z"/></svg>Chat</span>
+                      <span class="aw-mode"><svg viewBox="0 0 20 20"><path d="M7.5 6 3.5 10l4 4M12.5 6l4 4-4 4"/></svg>Code</span>
+                    </span>
+                  </div>
+                  <div class="aws-new"><span><svg viewBox="0 0 20 20"><path d="M10 4.5v11M4.5 10h11"/></svg>New chat</span><kbd>&#8984;N</kbd><svg viewBox="0 0 20 20"><circle cx="10" cy="10" r="6.5"/><path d="M10 6.5V10l2.5 1.5"/></svg></div>
+                  <div class="aws-search"><svg viewBox="0 0 20 20"><circle cx="9" cy="9" r="5"/><path d="m13 13 3.5 3.5"/></svg>Search chats&hellip;</div>
+                  <ul class="aws-chats">
+                    <li class="on"><span>Plan a Saturday in Chicago</span><time>1h ago</time></li>
+                    <li><span>Garlic butter pasta</span><time>3h ago</time></li>
+                    <li><span>Bakery site: menu page</span><time>yesterday</time></li>
+                    <li><span>Summarize the Q3 notes folder</span><time>Tue</time></li>
+                  </ul>
+                  <div class="aws-mem"><svg viewBox="0 0 20 20"><rect x="5" y="5" width="10" height="10" rx="2"/><path d="M8 2.5v2.5M12 2.5v2.5M8 15v2.5M12 15v2.5M2.5 8h2.5M2.5 12h2.5M15 8h2.5M15 12h2.5"/></svg>1 model in memory</div>
+                  <div class="aws-cal">
+                    <div class="awc-head"><span><svg viewBox="0 0 20 20"><path d="m6 8 4 4 4-4"/></svg><svg viewBox="0 0 20 20"><rect x="3.5" y="4.5" width="13" height="12" rx="2"/><path d="M3.5 8.5h13M7 3v3M13 3v3"/></svg>November</span><span class="awc-nav"><svg viewBox="0 0 20 20"><path d="m12 5-5 5 5 5"/></svg><svg viewBox="0 0 20 20"><path d="m8 5 5 5-5 5"/></svg></span></div>
+                    <div class="awc-grid"><b>M</b><b>T</b><b>W</b><b>T</b><b>F</b><b>S</b><b>S</b><span class="o">26</span><span class="o">27</span><span class="o">28</span><span class="o">29</span><span class="o">30</span><span class="o">31</span><span >1</span><span >2</span><span class="busy">3</span><span >4</span><span >5</span><span >6</span><span >7</span><span >8</span><span >9</span><span class="busy">10</span><span >11</span><span class="busy">12</span><span >13</span><span >14</span><span >15</span><span >16</span><span >17</span><span >18</span><span class="busy">19</span><span >20</span><span >21</span><span >22</span><span >23</span><span class="busy">24</span><span >25</span><span class="today">26</span><span class="busy">27</span><span >28</span><span >29</span><span >30</span><span class="o">1</span><span class="o">2</span><span class="o">3</span><span class="o">4</span><span class="o">5</span><span class="o">6</span></div>
+                    <p class="awc-next"><b>6:00 pm</b> Gym</p>
+                  </div>
+                  <div class="aws-user"><span class="aws-av">L</span><span>Linden</span><i></i><span class="aws-tools"><svg viewBox="0 0 20 20"><path d="M15.5 12A6 6 0 1 1 8 4.5a4.8 4.8 0 0 0 7.5 7.5z"/></svg><svg viewBox="0 0 20 20"><path d="M4 6h8M15 6h1M4 14h1M8 14h8"/><circle cx="13.5" cy="6" r="1.6"/><circle cx="6.5" cy="14" r="1.6"/></svg></span></div>
+                </aside>
+
+                <div class="awm">
+                  <div class="awm-bar" aria-hidden="true"><span class="aw-icon"><svg viewBox="0 0 20 20"><circle cx="10" cy="10" r="7"/><path d="M3 10h14M10 3c2 2.2 2.8 4.6 2.8 7s-.8 4.8-2.8 7c-2-2.2-2.8-4.6-2.8-7S8 5.2 10 3z"/></svg></span></div>
                   <div class="aw-scenery" aria-hidden="true"><img src="./ridge.jpg" alt="" /></div>
                   <div class="aw-landing">
                     <p class="aw-date">Thursday, November 26</p>
-                    <p class="aw-greet"><span class="mark aw-greet-mark" data-mark></span><span>How was your day, <em>Linden</em>?</span></p>
+                    <p class="aw-greet"><span class="mark aw-greet-mark" data-mark></span><span>Good afternoon, <em>Linden</em>.</span></p>
                     <div class="aw-dl dl-demo static" aria-hidden="true"><div class="dl-head"><span class="dl-title">Today</span><span class="dl-summary">3 done &middot; 3 coming up &middot; 1 needs you</span></div>
           <div class="dl-track" aria-hidden="true">
             <div class="dl-rail"></div>
@@ -75,19 +92,42 @@
                     </div>
 <div class="dl-ticks" aria-hidden="true"><span style="left:0%">6 am</span><span style="left:12.5%">9 am</span><span style="left:25%">noon</span><span style="left:37.5%">3 pm</span><span style="left:50%">6 pm</span><span style="left:62.5%">9 pm</span><span style="left:75%">midnight</span><span style="left:87.5%">3 am</span><span style="left:100%">6 am</span></div></div>
                   </div>
-                  <div class="aw-dock"><div class="aw-composer">
+                  <div class="aw-dock">
+                    <div class="aw-suggest" aria-hidden="true">
+                      <span><svg viewBox="0 0 20 20"><path d="M10 3c.6 3.6 1.9 5 5.5 5.5v1C11.9 10 10.6 11.4 10 15h-.1C9.4 11.4 8.1 10 4.5 9.5v-1C8.1 8 9.4 6.6 9.9 3z"/></svg>Something to cook tonight</span>
+                      <span><svg viewBox="0 0 20 20"><path d="M10 3c.6 3.6 1.9 5 5.5 5.5v1C11.9 10 10.6 11.4 10 15h-.1C9.4 11.4 8.1 10 4.5 9.5v-1C8.1 8 9.4 6.6 9.9 3z"/></svg>Help me write a message</span>
+                      <span><svg viewBox="0 0 20 20"><rect x="4" y="4" width="5" height="5" rx="1"/><rect x="11" y="4" width="5" height="5" rx="1"/><rect x="4" y="11" width="5" height="5" rx="1"/><rect x="11" y="11" width="5" height="5" rx="1"/></svg>Templates</span>
+                    </div>
+                    <div class="aw-composer">
                       <span class="aw-text" data-typer>Ask me anything, or give me a folder to work in...</span>
                       <span class="aw-row">
-                        <span class="aw-tool" aria-hidden="true"><svg viewBox="0 0 20 20"><path d="m6 12 4-4 4 4"/></svg></span>
+                        <span class="aw-tool" aria-hidden="true"><svg viewBox="0 0 20 20"><path d="M10 4.5v11M4.5 10h11"/></svg></span>
                         <span class="aw-spacer"></span>
                         <span class="aw-tool" aria-hidden="true"><svg viewBox="0 0 20 20"><rect x="7.5" y="3" width="5" height="9" rx="2.5"/><path d="M5 10a5 5 0 0 0 10 0M10 15v2.5"/></svg></span>
                         <span class="aw-chip"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 3c.6 3.6 1.9 5 5.5 5.5v1C11.9 10 10.6 11.4 10 15h-.1C9.4 11.4 8.1 10 4.5 9.5v-1C8.1 8 9.4 6.6 9.9 3z"/></svg>Linden 1</span>
                         <span class="aw-send" data-send aria-hidden="true"><svg viewBox="0 0 20 20"><path d="M10 15.5v-11M5.5 9 10 4.5 14.5 9"/></svg></span>
                       </span>
-                    </div></div>
-                  <div class="aw-status"><i></i>Running on your Apple M1 Max <b>&middot;</b> 37.1 of 64 GB VRAM <b>&middot;</b> Linden 1 ready</div>
-                  <span class="aw-tag">Last light over the ridge</span>
+                    </div>
+                    <div class="aw-status"><i></i>Apple M1 Max <b>&middot;</b> 28 / 52 GB memory</div>
+                  </div>
                 </div>
+
+                <aside class="awi" aria-hidden="true">
+                  <div class="awi-head"><span>Inspector</span><span class="awi-icons"><svg viewBox="0 0 20 20"><rect x="4" y="3.5" width="12" height="13" rx="2"/><path d="M7 7.5h6M7 10.5h6M7 13.5h3"/></svg><svg viewBox="0 0 20 20"><path d="M10 3 4.5 5.5v4c0 3.5 2.4 6.3 5.5 7.5 3.1-1.2 5.5-4 5.5-7.5v-4z"/></svg><svg viewBox="0 0 20 20"><rect x="3" y="4" width="14" height="12" rx="2.5"/><path d="M12 4v12"/></svg></span></div>
+                  <p class="awi-label">Environment</p>
+                  <div class="awi-row"><svg viewBox="0 0 20 20"><rect x="3" y="4" width="14" height="9.5" rx="1.5"/><path d="M7.5 16.5h5M10 13.5v3"/></svg><span>Apple M1 Max</span><em>28/52 GB</em></div>
+                  <div class="awi-row"><svg viewBox="0 0 20 20" class="acc"><path d="M10 3c.6 3.6 1.9 5 5.5 5.5v1C11.9 10 10.6 11.4 10 15h-.1C9.4 11.4 8.1 10 4.5 9.5v-1C8.1 8 9.4 6.6 9.9 3z"/></svg><span>Linden 1</span><em>Local</em></div>
+                  <div class="awi-row"><svg viewBox="0 0 20 20"><path d="M10 3 4.5 5.5v4c0 3.5 2.4 6.3 5.5 7.5 3.1-1.2 5.5-4 5.5-7.5v-4z"/></svg><span>Privacy</span><em>On device</em></div>
+                  <div class="awi-sep"></div>
+                  <p class="awi-label awi-split"><span>Context</span><em>2K / 96K</em></p>
+                  <p class="awi-big">2% used</p>
+                  <div class="awi-meter"><i style="width:0.3%"></i><i class="b" style="width:1%"></i><i class="c" style="width:0.6%"></i></div>
+                  <div class="awi-kv"><i></i><span>Messages</span><em>307</em><b>0.3%</b></div>
+                  <div class="awi-kv"><i class="b"></i><span>System &amp; tools</span><em>1K</em><b>1.0%</b></div>
+                  <div class="awi-kv"><i class="c"></i><span>Profile &amp; memory</span><em>232</em><b>0.2%</b></div>
+                  <div class="awi-kv faint"><i class="d"></i><span>Free space</span><em>94K</em><b>98.4%</b></div>
+                  <div class="awi-foot"><span>94K left in window</span><span class="awi-btn">Compact session</span></div>
+                </aside>
               </div>
             </div>
           </figure>
@@ -202,6 +242,84 @@
         </div>
       </section>
 
+      <!-- The built-in browser -->
+      <section class="scene web wrap" id="web">
+        <div class="scene-copy">
+          <p class="eyebrow">Built-in browser <span class="badge">New</span></p>
+          <h2 class="mega">The web, <em>inside.</em></h2>
+          <p class="lede">
+            A browser sits beside the chat, with tabs and DuckDuckGo search. Links, sources and videos open right there, and
+            Aldergrove uses it for web tasks itself, so there's no extension to install. Anything that sends, posts or pays
+            still asks you first.
+          </p>
+        </div>
+        <div class="scene-visual" aria-hidden="true">
+          <div class="bw">
+            <div class="bw-chat">
+              <p class="bw-q">Find a quick garlic butter pasta recipe</p>
+              <div class="bw-steps">
+                <p><span class="va-dot"></span>Searched the web <em>1.1 s</em></p>
+                <p><span class="va-dot"></span>Opened a recipe <em>1.8 s</em></p>
+                <p><span class="va-dot live"></span>Reading the page</p>
+              </div>
+              <p class="bw-a">Ready in 20 minutes: <b>spaghetti, butter, garlic, parsley</b> and a splash of the pasta water.</p>
+            </div>
+            <div class="bw-pane">
+              <div class="bw-tabs">
+                <span class="bw-tab"><svg class="ic" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17M12 3.5c2.4 2.6 3.4 5.5 3.4 8.5s-1 5.9-3.4 8.5c-2.4-2.6-3.4-5.5-3.4-8.5s1-5.9 3.4-8.5z"/></svg><span>Garlic Butter Pasta</span><b>AI</b></span>
+                <span class="bw-plus">+</span>
+              </div>
+              <div class="bw-bar">
+                <svg class="ic" viewBox="0 0 24 24"><path d="m14.5 6-6 6 6 6"/></svg>
+                <svg class="ic dim" viewBox="0 0 24 24"><path d="m9.5 6 6 6-6 6"/></svg>
+                <svg class="ic" viewBox="0 0 24 24"><path d="M19 12a7 7 0 1 1-2.1-5M19 4.5V8h-3.5"/></svg>
+                <span class="bw-addr"><span class="bw-addr-a">duckduckgo.com/?q=garlic+butter+pasta</span><span class="bw-addr-b">recipes.example/garlic-butter-pasta</span></span>
+              </div>
+              <div class="bw-page">
+                <div class="bw-results">
+                  <div class="bw-res on"><i></i><b></b><span></span><span class="s"></span></div>
+                  <div class="bw-res"><i></i><b></b><span></span><span class="s"></span></div>
+                  <div class="bw-res"><i></i><b></b><span></span><span class="s"></span></div>
+                </div>
+                <div class="bw-recipe">
+                  <p class="bw-h">Garlic Butter Pasta</p>
+                  <p class="bw-meta">20 minutes &middot; serves 2</p>
+                  <div class="bw-photo"></div>
+                  <div class="bw-lines"><span></span><span></span><span class="s"></span></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Photos and videos -->
+      <section class="scene show wrap" id="show">
+        <div class="scene-copy">
+          <p class="eyebrow">Photos and videos <span class="badge">New</span></p>
+          <h2 class="mega">Ask to <em>see</em> it.</h2>
+          <p class="lede">
+            Ask what something looks like and real photos appear in the chat, each with its source. Click one for a full-screen
+            viewer. Videos arrive as cards you can watch beside the chat.
+          </p>
+        </div>
+        <div class="scene-visual" aria-hidden="true">
+          <div class="vis vis-show">
+            <p class="va-q">What does a sea of clouds look like from up high?</p>
+            <p class="ph-head"><b>Sea of clouds</b> &middot; 4 photos</p>
+            <div class="ph-grid">
+              <span style="--x:12%;--y:70%"></span><span style="--x:48%;--y:58%"></span><span style="--x:78%;--y:72%"></span><span style="--x:30%;--y:88%"><em>Clouds below the ridge at dusk</em></span>
+            </div>
+            <p class="ph-src">Photos from the web, each with its credit &middot; uses the internet</p>
+            <div class="vid">
+              <span class="vid-thumb"><span class="vid-play"><svg class="ic" viewBox="0 0 24 24"><path d="M9 7v10l8-5z"/></svg></span></span>
+              <span class="vid-body"><b>A sea of clouds, filmed from the summit</b><span>YouTube</span></span>
+              <span class="vid-go">Watch</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
       <!-- Offline -->
       <section class="scene offline wrap" id="offline">
         <div class="scene-copy">
@@ -250,6 +368,37 @@
         </div>
       </section>
 
+      <!-- Bring your context -->
+      <section class="scene import wrap" id="import">
+        <div class="scene-copy">
+          <p class="eyebrow">Your context <span class="badge">New</span></p>
+          <h2 class="mega">Start where you <em>left off.</em></h2>
+          <p class="lede">
+            Already told ChatGPT, Claude or Gemini about yourself? Copy one prompt into it, paste its answer here, and Aldergrove
+            sorts it into your profile by topic. Untick anything you'd rather it didn't know. Passwords and card numbers are
+            dropped, and it all stays on your Mac.
+          </p>
+        </div>
+        <div class="scene-visual" aria-hidden="true">
+          <div class="vis vis-import">
+            <p class="im-title">Bring your context from another AI</p>
+            <p class="im-sub">7 facts found, sorted by your model. Untick anything you don't want Aldergrove to know.</p>
+            <p class="im-topic">About me</p>
+            <p class="im-row" style="--n:0"><i></i>Lives in Chicago</p>
+            <p class="im-row" style="--n:1"><i></i>Speaks English and Spanish</p>
+            <p class="im-topic">Work</p>
+            <p class="im-row" style="--n:2"><i></i>Runs a small bakery with two staff</p>
+            <p class="im-row" style="--n:3"><i></i>Building a new website for it</p>
+            <p class="im-topic">Preferences</p>
+            <p class="im-row" style="--n:4"><i></i>Short answers, metric units</p>
+            <p class="im-row off" style="--n:5"><i></i>Follows the Cubs closely</p>
+            <p class="im-topic">People</p>
+            <p class="im-row" style="--n:6"><i></i>Dana: plans events with the bakery</p>
+            <div class="im-actions"><span class="btn btn-accent btn-sm">Add 6 to my profile</span><span class="btn btn-ghost btn-sm">Back</span></div>
+          </div>
+        </div>
+      </section>
+
       <!-- Privacy, said three ways -->
       <section class="trio wrap" aria-label="Privacy">
         <p class="trio-line">Your data stays<br />on <em>your</em> Mac.</p>
@@ -266,7 +415,7 @@
 
       <!-- Go deeper -->
       <section class="deeper wrap" aria-label="More about Aldergrove">
-        <a class="deep-card" href="./product/index.html"><p class="eyebrow">Product</p><p class="deep-title">Everything it does</p><p class="deep-text">Mail, schedules, answers you can check, code, and the page check.</p><span class="deep-go" aria-hidden="true">&rarr;</span></a>
+        <a class="deep-card" href="./product/index.html"><p class="eyebrow">Product</p><p class="deep-title">Everything it does</p><p class="deep-text">Mail and schedules, the built-in browser, photos, your profile, code and the page check.</p><span class="deep-go" aria-hidden="true">&rarr;</span></a>
         <a class="deep-card" href="./research/index.html"><p class="eyebrow">Research</p><p class="deep-title">Measured, not claimed</p><p class="deep-text">Every lab run, the models we tried, and what we haven't settled.</p><span class="deep-go" aria-hidden="true">&rarr;</span></a>
         <a class="deep-card" href="./privacy/index.html"><p class="eyebrow">Privacy</p><p class="deep-title">What stays, what leaves</p><p class="deep-text">Each feature that uses the internet, what it sends, and to whom.</p><span class="deep-go" aria-hidden="true">&rarr;</span></a>
       </section>
