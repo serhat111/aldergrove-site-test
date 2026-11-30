@@ -19,8 +19,8 @@
     <meta name="twitter:image" content="./og-card.jpg" />
     <link rel="preload" as="image" href="./ridge.webp" type="image/webp" />
     <link rel="icon" type="image/svg+xml" href="./mark.svg" />
-    <script type="module" crossorigin src="./assets/main-DaGQIq9a.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/main-CDEhnOOG.css">
+    <script type="module" crossorigin src="./assets/main-DRqbwryW.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/main-BoD_gtbl.css">
   </head>
   <body>
     <a class="skip-link" href="#main">Skip to content</a>
@@ -37,7 +37,7 @@
       </a>
       <div class="nav-end">
         <button class="nav-menu" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Menu"><span></span><span></span></button>
-        <a class="btn btn-ink btn-sm" href="#get" data-to-signup>Get Aldergrove</a>
+        <a class="btn btn-ink btn-sm" href="#get">Download</a>
       </div>
     </header>
 
@@ -50,12 +50,13 @@
           <h1 class="display hero-title reveal">Above the <em>cloud.</em></h1>
           <p class="lede reveal">
             Aldergrove is an AI that runs on your Mac and lays your day out on one line: what it's done, what's next, and
-            what it's working on tonight. Free, private, even with the Wi-Fi off.
+            what it's working on tonight. Free for local chat, private, even with the Wi-Fi off.
           </p>
           <div class="cta-row reveal">
-            <a class="btn btn-accent" href="#get" data-to-signup>Get the Mac beta</a>
+            <a class="btn btn-accent" href="https://github.com/serhat111/aldergrove-releases/releases/latest/download/Aldergrove-Mac-arm64.dmg">Download for Mac</a>
             <a class="btn btn-ghost" href="#line">See it work</a>
           </div>
+          <p class="hero-note reveal">Apple Silicon (M1–M4) &middot; v0.1.1 beta &middot; Free local core, no account required</p>
         </div>
 
         <!-- The app, drawn in code with interactive mode switcher -->
@@ -619,9 +620,31 @@
         <div class="get-scene" aria-hidden="true"></div>
         <div class="wrap get-inner">
           <span class="mark mark-lg" data-mark></span>
-          <h2 class="display sm">Aldergrove for Mac</h2>
-          <p class="lede">Free, for Macs with Apple silicon. Join the beta and we'll email you when it opens.</p>
+          <h2 class="display sm">Download Aldergrove for Mac</h2>
+          <p class="lede">
+            Free for local chat &mdash; forever, with no account required. Built for Apple Silicon Macs (M1, M2, M3, M4).
+          </p>
+          <div class="cta-row center get-download-row">
+            <a class="btn btn-accent" href="https://github.com/serhat111/aldergrove-releases/releases/latest/download/Aldergrove-Mac-arm64.dmg">Download for Mac (.dmg)</a>
+            <a class="btn btn-ghost" href="https://github.com/serhat111/aldergrove-releases/releases/latest" target="_blank" rel="noreferrer">Release notes</a>
+          </div>
+          <p class="fine get-meta">v0.1.1 beta &middot; Apple Silicon (arm64) &middot; Works offline with Linden 1</p>
+
+          <div class="plan-strip" aria-label="Pricing overview">
+            <div class="plan-card">
+              <p class="eyebrow">Free forever</p>
+              <p class="plan-price">$0</p>
+              <p class="plan-desc">Unlimited local chat, 1-click model setup, BYOK cloud keys, built-in browser, Obsidian maps, interactive tables, offline Wikipedia, and quick Day Line reminders.</p>
+            </div>
+            <div class="plan-card pro">
+              <p class="eyebrow">Pro <span class="badge">Coming soon</span></p>
+              <p class="plan-price">$79<span>/year</span></p>
+              <p class="plan-desc">14-day free trial with no card required. Connected apps (Mail, Calendar, Drive, Slack, Notion), unlimited automations &amp; price watches, meeting notes, Office creation, and self-checking Code mode. <b>$49/yr</b> Founding Member rate for early adopters.</p>
+            </div>
+          </div>
+
           <form class="signup" id="signup" novalidate>
+            <p class="signup-kicker">Want release updates and the $49/yr Founding Member Pro invite?</p>
             <div class="signup-fields">
               <label class="field field-email" for="signup-email">
                 <span class="field-label">Email</span>
@@ -639,18 +662,17 @@
                   <option value="128+">128 GB or more</option>
                 </select>
               </label>
-              <button class="btn btn-accent signup-btn" type="submit" id="signup-submit">Join the Mac beta</button>
+              <button class="btn btn-ink signup-btn" type="submit" id="signup-submit">Notify me</button>
             </div>
             <label class="hp" aria-hidden="true">Leave this empty <input name="company" tabindex="-1" autocomplete="off" /></label>
             <p class="signup-status" id="signup-status" role="status" aria-live="polite"></p>
             <p class="fine">
-              We'll only email you about the beta, and you can ask to be removed at any time. Your Mac's memory tells us
-              which model to have ready for you; find it under Apple menu &gt; About This Mac.
+              Optional &mdash; you don't need to sign up to download or use Aldergrove. We'll only email about major updates and Pro launch.
             </p>
           </form>
           <div class="signup-done" id="signup-done" hidden>
             <p class="h2">You're on the list.</p>
-            <p class="lede">We'll email you when the Mac beta opens. Local models are free; cloud models bill through your own provider.</p>
+            <p class="lede">We'll email you about major releases and the Founding Member Pro offer.</p>
           </div>
         </div>
       </section>
