@@ -5,11 +5,22 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Research · Aldergrove</title>
     <meta name="description" content="How we test Aldergrove: hidden-test coding labs, graded Chat questions and engine speed tests, with every result and the computer it ran on." />
+    <meta name="theme-color" content="#1f1e1c" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Aldergrove" />
+    <meta property="og:title" content="Research · Aldergrove" />
+    <meta property="og:description" content="Measured, not claimed: every lab run, model comparison, and engine benchmark behind Aldergrove." />
+    <meta property="og:image" content="../og-card.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Research · Aldergrove" />
+    <meta name="twitter:description" content="Measured, not claimed: every lab run, model comparison, and engine benchmark behind Aldergrove." />
+    <meta name="twitter:image" content="../og-card.jpg" />
     <link rel="icon" type="image/svg+xml" href="../mark.svg" />
-    <script type="module" crossorigin src="../assets/main-CS99ELsB.js"></script>
-    <link rel="stylesheet" crossorigin href="../assets/main-B2Hsf0ZN.css">
+    <script type="module" crossorigin src="../assets/main-DaGQIq9a.js"></script>
+    <link rel="stylesheet" crossorigin href="../assets/main-CDEhnOOG.css">
   </head>
   <body class="page-sub">
+    <a class="skip-link" href="#main">Skip to content</a>
     <header class="nav" id="top">
       <nav class="nav-links" id="nav-links" aria-label="Pages">
         <a href="../research/index.html#release">Linden 1</a>
@@ -27,7 +38,7 @@
       </div>
     </header>
 
-    <main>
+    <main id="main">
       <section class="sub-hero wrap">
         <p class="eyebrow reveal">Research</p>
         <h1 class="display reveal">Measured, <em>not</em> claimed.</h1>
@@ -112,11 +123,11 @@
           </header>
           <div class="note-body">
             <p class="body reveal">We run three kinds of test, all on the computer the result is for. Unless a section says otherwise, it's an Apple M1 Max with 64 GB of memory.</p>
-            <div class="method-grid reveal">
-              <div><p class="mono faint">Coding lab</p><h3 class="h4">Five tasks, 71 hidden tests</h3><p class="body sm">The model plans and writes the code alone, in a fresh folder. It never sees the tests it's graded on: invoice (17), recurrence (17), spreadsheet (17), fix-inventory (9) and todo-priority (11).</p></div>
-              <div><p class="mono faint">Chat lab</p><h3 class="h4">13 real questions</h3><p class="body sm">Facts, maths, files, memory, and questions about things that don't exist. Each answer is graded right or wrong, with the time to first words and to the end.</p></div>
-              <div><p class="mono faint">Speed test</p><h3 class="h4">Same prompts, every engine</h3><p class="body sm">300-word-piece replies on code and prose, and a 4,500-token prompt to read. Cache off, first try of each, so engines are compared fairly.</p></div>
-            </div>
+              <div class="method-grid reveal">
+                <div><p class="mono faint">Coding lab</p><h3 class="h4">Five tasks, 71 hidden tests</h3><p class="body sm">The model plans and writes the code alone, in a fresh folder. It never sees the tests it's graded on: invoice (17), recurrence (17), spreadsheet (17), fix-inventory (9) and todo-priority (11).</p></div>
+                <div><p class="mono faint">Chat lab</p><h3 class="h4">13 real questions</h3><p class="body sm">Facts, math, files, memory, and questions about things that don't exist. Each answer is graded right or wrong, with the time to first words and to the end.</p></div>
+                <div><p class="mono faint">Speed test</p><h3 class="h4">Same prompts, every engine</h3><p class="body sm">300-word-piece replies on code and prose, and a 4,500-token prompt to read. Cache off, first try of each, so engines are compared fairly.</p></div>
+              </div>
             <p class="fine reveal">Everything here is one run per setup unless a section says so. Our own reruns show why that matters: see <a href="#reruns">One run proves little</a>.</p>
           </div>
         </article>
@@ -196,8 +207,9 @@
           </header>
           <div class="note-body">
             <p class="body reveal">
-              We ran the same Inkling files in two engines: llama.cpp, which Aldergrove's runner uses today, and PolyStrata,
-              a newer engine built for this kind of model. Speeds are word-pieces (tokens) a second.
+              We ran the same Inkling files in two engines: llama.cpp (Aldergrove's built-in runner) and PolyStrata,
+              a newer engine built for this kind of model that now powers default Mac installs in 0.1.1 (with llama.cpp
+              always a click away in Settings &gt; Engines). Speeds are word-pieces (tokens) a second.
             </p>
             <div class="bars reveal" aria-label="Writing speed, tokens per second">
               <p class="bars-cap mono faint">Writing speed on prose &middot; tokens a second</p>
@@ -399,7 +411,7 @@
           <div class="note-body">
             <ul class="findings open reveal">
               <li><b>8-bit against 4-bit, three runs each.</b> One run each says "no loss"; three will say it with confidence.</li>
-              <li><b>Should PolyStrata become Aldergrove's engine?</b> It's much faster, but it's a beta and only runs 3-bit and 4-bit files on a Mac.</li>
+              <li><b>PolyStrata 4-bit vs. 3-bit on Mac.</b> 0.1.1 ships PolyStrata with Inkling 3-bit as the default Mac engine (with llama.cpp available in Settings); full 3-run 4-bit repeats are next.</li>
               <li><b>The smaller Macs.</b> The 32, 24 and 16 GB choices follow from the 64 GB results and file sizes. Each gets its own lab.</li>
               <li><b>Full precision at 128 GB.</b> Not measured yet. If it's too slow, 8-bit goes first there too.</li>
               <li><b>Warm start.</b> Can a new chat start answering in seconds instead of minutes?</li>
@@ -424,6 +436,12 @@
 
     <footer class="foot wrap">
       <span class="brand brand-foot"><span class="mark mark-sm" data-mark></span><span class="wordmark">Aldergrove</span></span>
+      <nav class="foot-links" aria-label="Footer">
+        <a href="../product/index.html">Product</a>
+        <a href="../research/index.html" aria-current="page">Research</a>
+        <a href="../privacy/index.html">Privacy</a>
+        <a href="../index.html#get">Get Aldergrove</a>
+      </nav>
       <span class="faint">&copy; 2026 Aldergrove</span>
       <span class="mono faint">Last light over the ridge</span>
     </footer>

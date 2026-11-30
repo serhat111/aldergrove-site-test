@@ -3,13 +3,27 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Aldergrove</title>
-    <meta name="description" content="Aldergrove is an AI that runs on your Mac. It takes care of the small jobs in your day, answers with its sources and checks its own work, even offline." />
+    <title>Aldergrove — AI that runs on your Mac</title>
+    <meta name="description" content="Aldergrove is an AI that runs on your Mac. It lays your day out on one line, previews Office docs and PDFs beside the chat, answers with its sources, and checks its own work — even offline." />
+    <meta name="theme-color" content="#1f1e1c" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Aldergrove" />
+    <meta property="og:title" content="Aldergrove — Above the cloud." />
+    <meta property="og:description" content="An AI that runs on your Mac. Free, private, even with the Wi-Fi off." />
+    <meta property="og:image" content="./og-card.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Aldergrove — Above the cloud." />
+    <meta name="twitter:description" content="An AI that runs on your Mac. Free, private, even with the Wi-Fi off." />
+    <meta name="twitter:image" content="./og-card.jpg" />
+    <link rel="preload" as="image" href="./ridge.webp" type="image/webp" />
     <link rel="icon" type="image/svg+xml" href="./mark.svg" />
-    <script type="module" crossorigin src="./assets/main-CS99ELsB.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/main-B2Hsf0ZN.css">
+    <script type="module" crossorigin src="./assets/main-DaGQIq9a.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/main-CDEhnOOG.css">
   </head>
   <body>
+    <a class="skip-link" href="#main">Skip to content</a>
     <header class="nav" id="top">
       <nav class="nav-links" id="nav-links" aria-label="Sections">
         <a href="./research/index.html#release">Linden 1</a>
@@ -27,7 +41,7 @@
       </div>
     </header>
 
-    <main>
+    <main id="main">
       <!-- Hero: the ridge above the clouds, like the app's new-chat screen -->
       <section class="hero">
         <div class="hero-scene" aria-hidden="true"></div>
@@ -44,11 +58,16 @@
           </div>
         </div>
 
-        <!-- The app, drawn in code -->
+        <!-- The app, drawn in code with interactive mode switcher -->
         <div class="wrap">
-          <figure class="appwin reveal" aria-label="The Aldergrove app: chats and a calendar on the left, the day line in the middle, the Inspector on the right">
+          <div class="hero-tabs reveal" role="tablist" aria-label="Preview Aldergrove views">
+            <button type="button" class="hero-tab is-on" role="tab" aria-selected="true" data-hero-view="today">Today &amp; Day Line</button>
+            <button type="button" class="hero-tab" role="tab" aria-selected="false" data-hero-view="docs">Document Viewer</button>
+            <button type="button" class="hero-tab" role="tab" aria-selected="false" data-hero-view="browser">Built-in Browser</button>
+          </div>
+          <figure class="appwin reveal" aria-label="The Aldergrove app: chats and a calendar on the left, the workspace in the middle, and Inspector, Document Viewer, or Browser on the right">
             <div class="appwin-stage" data-w="1280">
-              <div class="aw aw2">
+              <div class="aw aw2" data-hero-panel="today">
                 <aside class="aws" aria-hidden="true">
                   <div class="aws-top">
                     <span class="aw-dots"><i></i><i></i><i></i></span>
@@ -77,7 +96,12 @@
 
                 <div class="awm">
                   <div class="awm-bar" aria-hidden="true"><span class="aw-icon"><svg viewBox="0 0 20 20"><circle cx="10" cy="10" r="7"/><path d="M3 10h14M10 3c2 2.2 2.8 4.6 2.8 7s-.8 4.8-2.8 7c-2-2.2-2.8-4.6-2.8-7S8 5.2 10 3z"/></svg></span></div>
-                  <div class="aw-scenery" aria-hidden="true"><img src="./ridge.jpg" alt="" /></div>
+                  <div class="aw-scenery" aria-hidden="true">
+                    <picture>
+                      <source srcset="ridge.webp" type="image/webp" />
+                      <img src="./ridge.jpg" alt="" fetchpriority="high" />
+                    </picture>
+                  </div>
                   <div class="aw-landing">
                     <p class="aw-date">Thursday, November 26</p>
                     <p class="aw-greet"><span class="mark aw-greet-mark" data-mark></span><span>Afternoon, <em>Linden</em>. What are we working on?</span></p>
@@ -130,6 +154,126 @@
                   <div class="awi-foot"><span>94K left in window</span><span class="awi-btn">Compact session</span></div>
                 </aside>
               </div>
+
+              <!-- View 2: Split Document & Office Viewer -->
+              <div class="aw aw-split" data-hero-panel="docs" hidden>
+                <aside class="aws" aria-hidden="true">
+                  <div class="aws-top">
+                    <span class="aw-dots"><i></i><i></i><i></i></span>
+                    <span class="aw-icon"><svg viewBox="0 0 20 20"><rect x="3" y="4" width="14" height="12" rx="2.5"/><path d="M8 4v12"/></svg></span>
+                    <span class="aw-modes">
+                      <span class="aw-mode on"><svg viewBox="0 0 20 20"><path d="M4.5 5h11v8h-7l-4 3z"/></svg>Chat</span>
+                      <span class="aw-mode"><svg viewBox="0 0 20 20"><path d="M7.5 6 3.5 10l4 4M12.5 6l4 4-4 4"/></svg>Code</span>
+                    </span>
+                  </div>
+                  <div class="aws-new"><span><svg viewBox="0 0 20 20"><path d="M10 4.5v11M4.5 10h11"/></svg>New chat</span><kbd>&#8984;N</kbd></div>
+                  <ul class="aws-chats">
+                    <li class="on"><span>Q4 launch kit &amp; budget</span><time>just now</time></li>
+                    <li><span>Plan a Saturday in Chicago</span><time>1h ago</time></li>
+                    <li><span>Bakery site: menu page</span><time>yesterday</time></li>
+                    <li><span>Summarize Q3 notes folder</span><time>Tue</time></li>
+                  </ul>
+                  <div class="aws-mem"><svg viewBox="0 0 20 20"><rect x="5" y="5" width="10" height="10" rx="2"/><path d="M8 2.5v2.5M12 2.5v2.5M8 15v2.5M12 15v2.5"/></svg>Linden 1 &middot; Local</div>
+                  <div class="aws-user"><span class="aws-av">L</span><span>Linden</span><i></i></div>
+                </aside>
+                <div class="aw-chatcol" aria-hidden="true">
+                  <div class="aw-msg-user">Build our Q4 budget workbook, executive summary, and launch deck in this folder.</div>
+                  <div class="aw-step-line"><i class="aw-step-dot"></i>Wrote 3 files, verified formulas &middot; 14s</div>
+                  <div class="aw-msg-reply">
+                    <p>Everything is ready in your Q4 Launch folder:</p>
+                    <p class="aw-chip-line"><span class="aw-doc-pill sage"><i></i>q4-budget.xlsx</span> Summary &amp; Headcount tabs with live formulas</p>
+                    <p class="aw-chip-line"><span class="aw-doc-pill blue"><i></i>executive-summary.docx</span> Two-page brief with metrics table</p>
+                    <p class="aw-chip-line"><span class="aw-doc-pill warm"><i></i>launch-deck.pptx</span> 4 slides with speaker notes</p>
+                  </div>
+                  <div class="aw-composer compact">
+                    <span class="aw-text">Add a sensitivity scenario for Q4 marketing spend&hellip;</span>
+                    <span class="aw-row"><span class="aw-spacer"></span><span class="aw-chip">Linden 1</span><span class="aw-send on"><svg viewBox="0 0 20 20"><path d="M10 15.5v-11M5.5 9 10 4.5 14.5 9"/></svg></span></span>
+                  </div>
+                </div>
+                <aside class="aw-docpane" aria-hidden="true">
+                  <div class="awd-tabs">
+                    <span class="awd-tab on"><i class="sage"></i>q4-budget.xlsx</span>
+                    <span class="awd-tab"><i class="blue"></i>executive-summary.docx</span>
+                    <span class="awd-tab"><i class="warm"></i>launch-deck.pptx</span>
+                  </div>
+                  <div class="awd-bar">
+                    <span class="awd-pill">XLSX</span>
+                    <span class="awd-meta">2 sheets &middot; 8 rows</span>
+                    <span class="awd-spacer"></span>
+                    <span class="awd-btn">Copy CSV</span>
+                    <span class="awd-btn">Open</span>
+                  </div>
+                  <div class="awd-sheet">
+                    <table>
+                      <thead><tr><th></th><th>A</th><th>B</th><th>C</th><th>D</th></tr></thead>
+                      <tbody>
+                        <tr class="hdr"><td>1</td><td>Category</td><td class="num">Q3 Actual</td><td class="num">Q4 Plan</td><td class="num">Delta</td></tr>
+                        <tr><td>2</td><td>Product &amp; R&amp;D</td><td class="num">$84,000</td><td class="num">$92,500</td><td class="num ok">+10.1%</td></tr>
+                        <tr><td>3</td><td>Launch Marketing</td><td class="num">$22,400</td><td class="num">$34,000</td><td class="num ok">+51.8%</td></tr>
+                        <tr><td>4</td><td>Infrastructure</td><td class="num">$11,200</td><td class="num">$9,800</td><td class="num">-12.5%</td></tr>
+                        <tr><td>5</td><td>Design &amp; Brand</td><td class="num">$16,500</td><td class="num">$18,000</td><td class="num ok">+9.1%</td></tr>
+                        <tr class="tot"><td>6</td><td>Total</td><td class="num">$134,100</td><td class="num">$154,300</td><td class="num ok">+15.1%</td></tr>
+                      </tbody>
+                    </table>
+                  </div>
+                  <div class="awd-sheet-tabs">
+                    <span class="on">Summary</span>
+                    <span>Headcount</span>
+                  </div>
+                </aside>
+              </div>
+
+              <!-- View 3: Built-in Side Browser -->
+              <div class="aw aw-split" data-hero-panel="browser" hidden>
+                <aside class="aws" aria-hidden="true">
+                  <div class="aws-top">
+                    <span class="aw-dots"><i></i><i></i><i></i></span>
+                    <span class="aw-icon"><svg viewBox="0 0 20 20"><rect x="3" y="4" width="14" height="12" rx="2.5"/><path d="M8 4v12"/></svg></span>
+                    <span class="aw-modes">
+                      <span class="aw-mode on"><svg viewBox="0 0 20 20"><path d="M4.5 5h11v8h-7l-4 3z"/></svg>Chat</span>
+                      <span class="aw-mode"><svg viewBox="0 0 20 20"><path d="M7.5 6 3.5 10l4 4M12.5 6l4 4-4 4"/></svg>Code</span>
+                    </span>
+                  </div>
+                  <div class="aws-new"><span><svg viewBox="0 0 20 20"><path d="M10 4.5v11M4.5 10h11"/></svg>New chat</span><kbd>&#8984;N</kbd></div>
+                  <ul class="aws-chats">
+                    <li class="on"><span>Watch studio monitor price</span><time>4m ago</time></li>
+                    <li><span>Plan a Saturday in Chicago</span><time>1h ago</time></li>
+                    <li><span>Q4 launch kit &amp; budget</span><time>yesterday</time></li>
+                  </ul>
+                  <div class="aws-mem"><svg viewBox="0 0 20 20"><rect x="5" y="5" width="10" height="10" rx="2"/></svg>Linden 1 &middot; Local</div>
+                  <div class="aws-user"><span class="aws-av">L</span><span>Linden</span><i></i></div>
+                </aside>
+                <div class="aw-chatcol" aria-hidden="true">
+                  <div class="aw-msg-user">Keep an eye on this monitor and tell me if it drops below $450.</div>
+                  <div class="aw-step-line"><i class="aw-step-dot"></i>Opened page, read current price ($499) &middot; 2.1s</div>
+                  <div class="aw-msg-reply">
+                    <p>Set a price watch for <b>Studio Reference 27"</b>. Current price is <b>$499</b>; I'll check once a day and alert you on your day line if it drops below <b>$450</b>.</p>
+                    <p class="aw-chip-line"><span class="aw-doc-pill warm"><i></i>Watching &middot; Below $450</span></p>
+                  </div>
+                  <div class="aw-composer compact">
+                    <span class="aw-text">Ask about this page&hellip;</span>
+                    <span class="aw-row"><span class="aw-spacer"></span><span class="aw-chip">Linden 1</span><span class="aw-send on"><svg viewBox="0 0 20 20"><path d="M10 15.5v-11M5.5 9 10 4.5 14.5 9"/></svg></span></span>
+                  </div>
+                </div>
+                <aside class="aw-docpane aw-browserpane" aria-hidden="true">
+                  <div class="awd-tabs">
+                    <span class="awd-tab on"><i class="warm"></i>Studio Reference 27&Prime; <b class="awb-ai">AI</b></span>
+                    <span class="awd-tab">DuckDuckGo</span>
+                  </div>
+                  <div class="awd-bar">
+                    <span class="awb-url">audio-gear.example/monitors/reference-27</span>
+                    <span class="awd-btn">Ask page</span>
+                  </div>
+                  <div class="awb-content">
+                    <div class="awb-hero-img"></div>
+                    <p class="awb-title">Studio Reference 27&Prime; Display</p>
+                    <p class="awb-price"><strong>$499.00</strong> <span>In stock &middot; Free shipping</span></p>
+                    <div class="awb-specs">
+                      <span>5K Matte Glass</span><span>USB-C 96W</span><span>P3 Wide Color</span>
+                    </div>
+                  </div>
+                </aside>
+              </div>
             </div>
           </figure>
         </div>
@@ -145,28 +289,35 @@
             "remind me at 8" and you see where it lands before you send it. Press Enter and it's set, right there.
           </p>
         </div>
-        <div class="dl-demo" aria-label="The day line: 4 done, 3 coming up, 1 needs you">
+        <div class="dl-demo" data-dl-interactive aria-label="The day line: 3 done, 3 coming up, 1 needs you">
           <div class="dl-head"><span class="dl-title">Today</span><span class="dl-summary">3 done &middot; 3 coming up &middot; 1 needs you</span></div>
-          <div class="dl-track" aria-hidden="true">
-            <div class="dl-rail"></div>
-            <div class="dl-past"></div>
-            <div class="dl-night"><span>Tonight</span></div>
-            <div class="dl-now"><span>now</span></div>
-            <span class="dl-mark done" style="left:8.3%;--n:0" title="08:00 Scheduled: unanswered mail"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M17 3.5 20 6.5l-3 3M20 6.5H8a4 4 0 0 0-4 4v1M7 20.5 4 17.5l3-3M4 17.5h12a4 4 0 0 0 4-4v-1"/></svg></span><span class="dl-mark done" style="left:14.6%;--n:1" title="09:30 Check-in"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5h14v10H9l-4 4z"/></svg></span><span class="dl-mark done" style="left:23.6%;--n:2" title="11:40 Reminder: call the bakery"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 16V11a6 6 0 0 1 12 0v5l1.5 2h-15zM10 20.5a2.2 2.2 0 0 0 4 0"/></svg></span><span class="dl-mark needs" style="left:37.5%;--n:3" title="15:00 Follow-up: Dana hasn't replied"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M10 8 5 12.5l5 4.5M5.5 12.5H14a5 5 0 0 1 5 5V19"/></svg></span><span class="dl-mark coming" style="left:47.9%;--n:4" title="17:30 Reminder"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 16V11a6 6 0 0 1 12 0v5l1.5 2h-15zM10 20.5a2.2 2.2 0 0 0 4 0"/></svg></span><span class="dl-mark coming" style="left:52.1%;--n:5" title="18:30 Scheduled: tomorrow's meetings"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M17 3.5 20 6.5l-3 3M20 6.5H8a4 4 0 0 0-4 4v1M7 20.5 4 17.5l3-3M4 17.5h12a4 4 0 0 0 4-4v-1"/></svg></span><span class="dl-mark coming" style="left:70.8%;--n:6" title="23:00 Tonight's list"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"/></svg><b>2</b></span>
-            <div class="dl-ghost"><span class="dl-ghost-dot"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18zM12 7v5l3 2"/></svg></span><span class="dl-ghost-label">Lands here &middot; 8:00 pm</span></div>
-            <div class="dl-card">
-              <span class="dl-item-icon"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M10 8 5 12.5l5 4.5M5.5 12.5H14a5 5 0 0 1 5 5V19"/></svg></span>
+          <div class="dl-track">
+            <div class="dl-rail" aria-hidden="true"></div>
+            <div class="dl-past" aria-hidden="true"></div>
+            <div class="dl-night" aria-hidden="true"><span>Tonight</span></div>
+            <div class="dl-now" aria-hidden="true"><span>now</span></div>
+            <button type="button" class="dl-mark done" style="left:8.3%;--n:0" data-pos="8.3" data-kind="Scheduled" data-time="8:00 am" data-state="Done" data-text="Checked inbox: 3 emails needed a reply today." data-cta="View" aria-label="8:00 am Scheduled: unanswered mail"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M17 3.5 20 6.5l-3 3M20 6.5H8a4 4 0 0 0-4 4v1M7 20.5 4 17.5l3-3M4 17.5h12a4 4 0 0 0 4-4v-1"/></svg></button>
+            <button type="button" class="dl-mark done" style="left:14.6%;--n:1" data-pos="14.6" data-kind="Check-in" data-time="9:30 am" data-state="Done" data-text="Morning brief ready: 2 meetings and Q4 budget draft." data-cta="Read" aria-label="9:30 am Check-in"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5h14v10H9l-4 4z"/></svg></button>
+            <button type="button" class="dl-mark done" style="left:23.6%;--n:2" data-pos="23.6" data-kind="Reminder" data-time="11:40 am" data-state="Done" data-text="Call the bakery about Saturday's catering order." data-cta="Done" aria-label="11:40 am Reminder: call the bakery"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 16V11a6 6 0 0 1 12 0v5l1.5 2h-15zM10 20.5a2.2 2.2 0 0 0 4 0"/></svg></button>
+            <button type="button" class="dl-mark needs is-active" style="left:37.5%;--n:3" data-pos="37.5" data-kind="Follow-up" data-time="3:00 pm" data-state="Needs you" data-text="Dana hasn't replied about the venue. A draft is ready." data-cta="Open" aria-label="3:00 pm Follow-up: Dana hasn't replied"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M10 8 5 12.5l5 4.5M5.5 12.5H14a5 5 0 0 1 5 5V19"/></svg></button>
+            <button type="button" class="dl-mark coming" style="left:47.9%;--n:4" data-pos="47.9" data-kind="Reminder" data-time="5:30 pm" data-state="Coming up" data-text="Pick up dry cleaning before 6:00 pm." data-cta="Edit" aria-label="5:30 pm Reminder"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 16V11a6 6 0 0 1 12 0v5l1.5 2h-15zM10 20.5a2.2 2.2 0 0 0 4 0"/></svg></button>
+            <button type="button" class="dl-mark coming" style="left:52.1%;--n:5" data-pos="52.1" data-kind="Scheduled" data-time="6:30 pm" data-state="Coming up" data-text="Prep tomorrow's 2 meetings and pull related notes." data-cta="Open" aria-label="6:30 pm Scheduled: tomorrow's meetings"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M17 3.5 20 6.5l-3 3M20 6.5H8a4 4 0 0 0-4 4v1M7 20.5 4 17.5l3-3M4 17.5h12a4 4 0 0 0 4-4v-1"/></svg></button>
+            <button type="button" class="dl-mark coming" style="left:70.8%;--n:6" data-pos="70.8" data-kind="Tonight" data-time="11:00 pm" data-state="Queued" data-text="2 tasks queued: run test suite and tidy Q3 notes folder." data-cta="Queue" aria-label="11:00 pm Tonight's list"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"/></svg><b>2</b></button>
+            <div class="dl-ghost" aria-hidden="true"><span class="dl-ghost-dot"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18zM12 7v5l3 2"/></svg></span><span class="dl-ghost-label">Lands here &middot; 8:00 pm</span></div>
+            <div class="dl-card" data-dl-card aria-live="polite">
+              <span class="dl-item-icon" data-dl-icon><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M10 8 5 12.5l5 4.5M5.5 12.5H14a5 5 0 0 1 5 5V19"/></svg></span>
               <span class="dl-item-body">
-                <span class="dl-item-meta">Follow-up &middot; 3:00 pm &middot; <em>Needs you</em></span>
-                <span class="dl-item-text">Dana hasn't replied about the venue. A draft is ready.</span>
+                <span class="dl-item-meta" data-dl-meta>Follow-up &middot; 3:00 pm &middot; <em>Needs you</em></span>
+                <span class="dl-item-text" data-dl-text>Dana hasn't replied about the venue. A draft is ready.</span>
               </span>
-              <span class="dl-item-go">Open</span>
+              <span class="dl-item-go" data-dl-cta>Open</span>
             </div>
           </div>
           <div class="dl-ticks" aria-hidden="true"><span style="left:0%">6 am</span><span style="left:12.5%">9 am</span><span style="left:25%">noon</span><span style="left:37.5%">3 pm</span><span style="left:50%">6 pm</span><span style="left:62.5%">9 pm</span><span style="left:75%">midnight</span><span style="left:87.5%">3 am</span><span style="left:100%">6 am</span></div>
-          <div class="dl-compose" aria-hidden="true"><span class="dl-typed">Remind me at 8 to call Mum</span><span class="dl-caret"></span></div>
+          <div class="dl-compose" aria-hidden="true"><span class="dl-typed">Remind me at 8 to call Mom</span><span class="dl-caret"></span></div>
           <ul class="dl-legend">
             <li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 16V11a6 6 0 0 1 12 0v5l1.5 2h-15zM10 20.5a2.2 2.2 0 0 0 4 0"/></svg>Reminder</li><li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M10 8 5 12.5l5 4.5M5.5 12.5H14a5 5 0 0 1 5 5V19"/></svg>Follow-up</li><li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M17 3.5 20 6.5l-3 3M20 6.5H8a4 4 0 0 0-4 4v1M7 20.5 4 17.5l3-3M4 17.5h12a4 4 0 0 0 4-4v-1"/></svg>Scheduled</li><li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5h14v10H9l-4 4z"/></svg>Check-in</li><li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"/></svg>Tonight</li>
+            <li class="dl-hint">Hover or click any mark</li>
           </ul>
         </div>
       </section>
@@ -233,7 +384,7 @@
               <p class="ho-title">What should I do with this?</p>
               <div class="ho-actions">
                 <span class="ho-act first"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M10 8 5 12.5l5 4.5M5.5 12.5H14a5 5 0 0 1 5 5V19"/></svg>Draft a reply</span>
-                <span class="ho-act"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6h11M9 12h11M9 18h11M4.5 6h.01M4.5 12h.01M4.5 18h.01"/></svg>Summarise</span>
+                <span class="ho-act"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6h11M9 12h11M9 18h11M4.5 6h.01M4.5 12h.01M4.5 18h.01"/></svg>Summarize</span>
                 <span class="ho-act"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 16V11a6 6 0 0 1 12 0v5l1.5 2h-15zM10 20.5a2.2 2.2 0 0 0 4 0"/></svg>Remind me tomorrow</span>
                 <span class="ho-act quiet"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 11.5l-8.2 8.2a5 5 0 0 1-7.1-7.1l8.2-8.2a3.3 3.3 0 0 1 4.7 4.7l-8.2 8.2a1.7 1.7 0 0 1-2.4-2.4l7.5-7.5"/></svg>Just attach</span>
               </div>
@@ -290,6 +441,48 @@
                 </div>
               </div>
             </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Document & Office Viewer + Interactive Tables -->
+      <section class="scene docs wrap" id="docs">
+        <div class="scene-copy">
+          <p class="eyebrow">Document Viewer <span class="badge">New</span></p>
+          <h2 class="mega">Files open <em>right beside</em> the chat.</h2>
+          <p class="lede">
+            Word docs, multi-sheet Excel workbooks, PowerPoint decks with speaker notes, native PDFs, and Markdown open in a
+            split viewer the moment Aldergrove creates them. Click any filename chip in a reply, sort any table in place, or
+            save a whole answer to disk.
+          </p>
+        </div>
+        <div class="scene-visual">
+          <div class="doc-showcase">
+            <div class="ds-tabs" aria-hidden="true">
+              <span class="ds-tab on"><i class="sage"></i>q4-budget.xlsx</span>
+              <span class="ds-tab"><i class="blue"></i>executive-summary.docx</span>
+              <span class="ds-tab"><i class="warm"></i>launch-deck.pptx</span>
+              <span class="ds-tab"><i class="rose"></i>one-pager.pdf</span>
+            </div>
+            <div class="ds-bar">
+              <span class="ds-meta">Interactive table &middot; click a column to sort</span>
+              <span class="ds-actions" aria-hidden="true"><span>CSV</span><span>Open sheet</span></span>
+            </div>
+            <table class="ds-table" data-sort-table>
+              <thead>
+                <tr>
+                  <th scope="col"><button type="button" data-sort-col="0">Category <i aria-hidden="true">&#8597;</i></button></th>
+                  <th scope="col" class="num"><button type="button" data-sort-col="1">Q4 Budget <i aria-hidden="true">&#8597;</i></button></th>
+                  <th scope="col" class="num"><button type="button" data-sort-col="2">Change <i aria-hidden="true">&#8597;</i></button></th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr><td>Product &amp; R&amp;D</td><td class="num" data-val="92500">$92,500</td><td class="num ok" data-val="10.1">+10.1%</td></tr>
+                <tr><td>Launch Marketing</td><td class="num" data-val="34000">$34,000</td><td class="num ok" data-val="51.8">+51.8%</td></tr>
+                <tr><td>Design &amp; Brand</td><td class="num" data-val="18000">$18,000</td><td class="num ok" data-val="9.1">+9.1%</td></tr>
+                <tr><td>Infrastructure</td><td class="num" data-val="9800">$9,800</td><td class="num" data-val="-12.5">-12.5%</td></tr>
+              </tbody>
+            </table>
           </div>
         </div>
       </section>
@@ -416,7 +609,7 @@
 
       <!-- Go deeper -->
       <section class="deeper wrap" aria-label="More about Aldergrove">
-        <a class="deep-card" href="./product/index.html"><p class="eyebrow">Product</p><p class="deep-title">Everything it does</p><p class="deep-text">Mail and schedules, the built-in browser, photos, your profile, code and the page check.</p><span class="deep-go" aria-hidden="true">&rarr;</span></a>
+        <a class="deep-card" href="./product/index.html"><p class="eyebrow">Product</p><p class="deep-title">Everything it does</p><p class="deep-text">Document viewer, interactive tables, Obsidian maps, the built-in browser, mail, schedules, and code checks.</p><span class="deep-go" aria-hidden="true">&rarr;</span></a>
         <a class="deep-card" href="./research/index.html"><p class="eyebrow">Research</p><p class="deep-title">Measured, not claimed</p><p class="deep-text">Every lab run, the models we tried, and what we haven't settled.</p><span class="deep-go" aria-hidden="true">&rarr;</span></a>
         <a class="deep-card" href="./privacy/index.html"><p class="eyebrow">Privacy</p><p class="deep-title">What stays, what leaves</p><p class="deep-text">Each feature that uses the internet, what it sends, and to whom.</p><span class="deep-go" aria-hidden="true">&rarr;</span></a>
       </section>
@@ -465,6 +658,12 @@
 
     <footer class="foot wrap">
       <span class="brand brand-foot"><span class="mark mark-sm" data-mark></span><span class="wordmark">Aldergrove</span></span>
+      <nav class="foot-links" aria-label="Footer">
+        <a href="./product/index.html">Product</a>
+        <a href="./research/index.html">Research</a>
+        <a href="./privacy/index.html">Privacy</a>
+        <a href="#get" data-to-signup>Get Aldergrove</a>
+      </nav>
       <span class="faint">&copy; 2026 Aldergrove</span>
       <span class="mono faint">Last light over the ridge</span>
     </footer>
