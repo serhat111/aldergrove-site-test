@@ -208,8 +208,8 @@
           <div class="note-body">
             <p class="body reveal">
               We ran the same Inkling files in two engines: llama.cpp (Aldergrove's built-in runner) and PolyStrata,
-              a newer engine built for this kind of model that now powers default Mac installs in 0.1.1 (with llama.cpp
-              always a click away in Settings &gt; Engines). Speeds are word-pieces (tokens) a second.
+              a newer engine built for this kind of model. Aldergrove ships with llama.cpp; PolyStrata is a lab
+              engine we test against, not in the app yet. Speeds are word-pieces (tokens) a second.
             </p>
             <div class="bars reveal" aria-label="Writing speed, tokens per second">
               <p class="bars-cap mono faint">Writing speed on prose &middot; tokens a second</p>
@@ -411,7 +411,7 @@
           <div class="note-body">
             <ul class="findings open reveal">
               <li><b>8-bit against 4-bit, three runs each.</b> One run each says "no loss"; three will say it with confidence.</li>
-              <li><b>PolyStrata 4-bit vs. 3-bit on Mac.</b> 0.1.1 ships PolyStrata with Inkling 3-bit as the default Mac engine (with llama.cpp available in Settings); full 3-run 4-bit repeats are next.</li>
+              <li><b>PolyStrata in the app.</b> It's faster here but still beta on Mac, so 0.1.1 ships llama.cpp. Whether PolyStrata can ship comes after more runs.</li>
               <li><b>The smaller Macs.</b> The 32, 24 and 16 GB choices follow from the 64 GB results and file sizes. Each gets its own lab.</li>
               <li><b>Full precision at 128 GB.</b> Not measured yet. If it's too slow, 8-bit goes first there too.</li>
               <li><b>Warm start.</b> Can a new chat start answering in seconds instead of minutes?</li>
